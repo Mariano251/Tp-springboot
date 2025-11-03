@@ -20,7 +20,7 @@ Esta es una aplicación de consola desarrollada con Spring Boot que permite gest
 ### Clonar el Repositorio
 
 ```bash
-git clone https://github.com/sudogringo/FundamentosSpingBoot.git
+git clone https://github.com/Mariano251/Tp-springboot
 cd tareas
 ```
 
